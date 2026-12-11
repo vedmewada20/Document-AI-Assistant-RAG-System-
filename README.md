@@ -12,7 +12,7 @@ An end-to-end **Retrieval-Augmented Generation (RAG)** application that allows u
 - **100% Free Local Embeddings:** Runs `HuggingFaceEmbeddings` locally without needing a paid OpenAI API key.
 - **Fast Inference:** Powered by Groq's ultra-fast LLM API (`openai/gpt-oss-120b`).
 - **Interactive UI:** Clean chat interface built with Streamlit, including expandable source context previews.
-
+python-dotenv
 ---
 
 ## 🛠️ Tech Stack
