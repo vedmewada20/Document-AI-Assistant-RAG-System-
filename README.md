@@ -42,18 +42,23 @@ RAG system/
 ```
 [requirements.txt]
 (https://github.com/user-attachments/files/36213591/requirements.txt)
+
 [notes.txt]
 (https://github.com/user-attachments/files/36213588/notes.txt)
+
 [main.py]
 (https://github.com/user-attachments/files/36213586/main.py)
+
 [GRU.pdf]
 (https://github.com/user-attachments/files/36213581/GRU.pdf)
+
 [deeplearning.pdf]
 (https://github.com/user-attachments/files/36213516/deeplearning.pdf)
+
 [create_db.py]
 (https://github.com/user-attachments/files/36213509/create_db.py)
 
 #Project UI:
-Image 1 :-<img width="1502" height="897" alt="Screenshot 2026-12-11 171158" src="https://github.com/user-attachments/assets/567386fb-6ea2-4f61-b334-00857850bfd1" />
-Image 2 :- <img width="1447" height="905" alt="Screenshot 2026-12-11 171138" src="https://github.com/user-attachments/assets/64f4a797-853f-484d-8f47-fa52e572a029" />
-Image 3 :- <img width="1917" height="902" alt="Screenshot 2026-12-11 171023" src="https://github.com/user-attachments/assets/a0d876cc-e5a8-492d-9b41-cafaab28c450" />
+Image 1 :- <img width="1917" height="902" alt="Screenshot 2026-12-11 171023" src="https://github.com/user-attachments/assets/a0d876cc-e5a8-492d-9b41-cafaab28c450" />
+Image 2 :- <img width="1502" height="897" alt="Screenshot 2026-12-11 171158" src="https://github.com/user-attachments/assets/567386fb-6ea2-4f61-b334-00857850bfd1" />
+Image 3 :- <img width="1447" height="905" alt="Screenshot 2026-12-11 171138" src="https://github.com/user-attachments/assets/64f4a797-853f-484d-8f47-fa52e572a029" />
