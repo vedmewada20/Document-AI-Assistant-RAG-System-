@@ -1,0 +1,29 @@
+# Core LangChain & Groq Integration
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+groq
+
+# Embeddings & Vector Database (Local & Free)
+langchain-huggingface
+sentence-transformers
+chromadb
+faiss-cpu
+
+# Document Loaders (PDF, Word, Text, Web)
+pypdf
+pymupdf
+python-docx
+beautifulsoup4
+
+# Backend API & UI (Optional - keep what you use)
+fastapi
+uvicorn
+pydantic
+streamlit
+
+# Environment & Utilities
+python-dotenv
+tiktoken
